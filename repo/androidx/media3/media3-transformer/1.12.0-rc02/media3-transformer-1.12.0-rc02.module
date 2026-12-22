@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.media3",
+    "module": "media3-transformer",
+    "version": "1.12.0-rc02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-effect",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-muxer",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-transformer-1.12.0-rc02.aar",
+          "url": "media3-transformer-1.12.0-rc02.aar",
+          "size": 657455,
+          "sha512": "3b53fde8caf2f60507fd3e16c4cc786cccbf1abdc517a0cdbf301e6cdf10ea1ec86b39e4555bb83337bca1677174a51c846a8d6e5dee0f315544b0915764924b",
+          "sha256": "0220f97b4dc34f633335ffa07f736449ac94216acc3a08ee2c36e5536f24d7c6",
+          "sha1": "a8657568e1537b29e8f7f6ca6310ad559ad776b2",
+          "md5": "dd32413dbdc4c0ff742ee935b50cf612"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "androidx.concurrent",
+          "module": "concurrent-futures",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-datasource",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-container",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-effect",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-muxer",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-transformer-1.12.0-rc02.aar",
+          "url": "media3-transformer-1.12.0-rc02.aar",
+          "size": 657455,
+          "sha512": "3b53fde8caf2f60507fd3e16c4cc786cccbf1abdc517a0cdbf301e6cdf10ea1ec86b39e4555bb83337bca1677174a51c846a8d6e5dee0f315544b0915764924b",
+          "sha256": "0220f97b4dc34f633335ffa07f736449ac94216acc3a08ee2c36e5536f24d7c6",
+          "sha1": "a8657568e1537b29e8f7f6ca6310ad559ad776b2",
+          "md5": "dd32413dbdc4c0ff742ee935b50cf612"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "media3-transformer-1.12.0-rc02-sources.jar",
+          "url": "media3-transformer-1.12.0-rc02-sources.jar",
+          "size": 411628,
+          "sha512": "2c07a29111d723706a673019eb0a09d5bbdcfa3ce4faa67edc902396cfb2c24df603790640165df413378d3a53c1d2638ce5e45fdb45bbb4954877747d020eeb",
+          "sha256": "5b407513b1d89b435936579d6ff64cbaf8bac89f8ff5aec91cdcba1002e219bd",
+          "sha1": "dfb1783112f2ce92be2b3dc90cbc8740ca18fce9",
+          "md5": "5516eee2ebfa998a2e448d7b385c0cf9"
+        }
+      ]
+    }
+  ]
+}

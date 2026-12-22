@@ -1,0 +1,169 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.media3",
+    "module": "media3-session",
+    "version": "1.12.0-rc02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-service",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-session-1.12.0-rc02.aar",
+          "url": "media3-session-1.12.0-rc02.aar",
+          "size": 948705,
+          "sha512": "7f6247c9de8412f50a6ce801e4d262a653ae297912ea1b3192e2c2e53136e1f4e3ac6f9c174070da0885d7fdeb817bc3bc997d1c994a2c314fbdc920f3b7b61e",
+          "sha256": "c4461b8c94a7880e49601d8ca651357fdf1bbce808f3b4cbbca7e30f9970f4b8",
+          "sha1": "fd4d6a081e0311155b79109df8342804ccd0f291",
+          "md5": "416ce582eccb16b58b49b2caa6e8e3a2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-datasource",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.concurrent",
+          "module": "concurrent-futures",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.media",
+          "module": "media",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-service",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "androidx.mediarouter",
+          "module": "mediarouter",
+          "version": {
+            "requires": "1.9.1"
+          },
+          "reason": "Avoids BadParcelableException and ClassCastException in older versions"
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-session-1.12.0-rc02.aar",
+          "url": "media3-session-1.12.0-rc02.aar",
+          "size": 948705,
+          "sha512": "7f6247c9de8412f50a6ce801e4d262a653ae297912ea1b3192e2c2e53136e1f4e3ac6f9c174070da0885d7fdeb817bc3bc997d1c994a2c314fbdc920f3b7b61e",
+          "sha256": "c4461b8c94a7880e49601d8ca651357fdf1bbce808f3b4cbbca7e30f9970f4b8",
+          "sha1": "fd4d6a081e0311155b79109df8342804ccd0f291",
+          "md5": "416ce582eccb16b58b49b2caa6e8e3a2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "media3-session-1.12.0-rc02-sources.jar",
+          "url": "media3-session-1.12.0-rc02-sources.jar",
+          "size": 442762,
+          "sha512": "76bd509b62daa0faf4f103ff0f46ce6dd282d6a1aed682275c0f96050bd4face08525d9e4922772ceb21ba7d70c7654f35ca7e0178f4a7743cfec50c9c888c76",
+          "sha256": "c798a1cffb8a6dd3de96223058546ba4e22b661e3df7382ca14bef59664d4dd4",
+          "sha1": "7165aa97c0d334bed6d8789f2edd96a8724013d8",
+          "md5": "99f024ab48ec4b280fb2f29f0ba53ec9"
+        }
+      ]
+    }
+  ]
+}

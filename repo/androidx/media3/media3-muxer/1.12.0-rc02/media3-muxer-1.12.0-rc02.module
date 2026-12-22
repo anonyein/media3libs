@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.media3",
+    "module": "media3-muxer",
+    "version": "1.12.0-rc02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-muxer-1.12.0-rc02.aar",
+          "url": "media3-muxer-1.12.0-rc02.aar",
+          "size": 118432,
+          "sha512": "12d501ba2442879e4f7ef2b9ea4034a9b5e8fc5e085796ee3373c98f7ff091f8acbbae3528495bb094e5133dcaff7c4c5e3b00f923f8e29547c0d8e8974da576",
+          "sha256": "4bc534972cb745e03921ee173bdc9892f87e8577017b0d07ae8fc4b9dcaec85c",
+          "sha1": "2a8fe0432961ee32341d49f16e3e2dbd488f6e53",
+          "md5": "92e8f714e0be7b57184295a47f24f54f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-container",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-common",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-muxer-1.12.0-rc02.aar",
+          "url": "media3-muxer-1.12.0-rc02.aar",
+          "size": 118432,
+          "sha512": "12d501ba2442879e4f7ef2b9ea4034a9b5e8fc5e085796ee3373c98f7ff091f8acbbae3528495bb094e5133dcaff7c4c5e3b00f923f8e29547c0d8e8974da576",
+          "sha256": "4bc534972cb745e03921ee173bdc9892f87e8577017b0d07ae8fc4b9dcaec85c",
+          "sha1": "2a8fe0432961ee32341d49f16e3e2dbd488f6e53",
+          "md5": "92e8f714e0be7b57184295a47f24f54f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "media3-muxer-1.12.0-rc02-sources.jar",
+          "url": "media3-muxer-1.12.0-rc02-sources.jar",
+          "size": 99160,
+          "sha512": "a7755b6f4f1742fb8252e2c7e028125e468dd22b0ce60cc35e4ed1f9552d5b0df04a79fd8eaf27047c60a9199bd13c060b27230ec62344bfde1d3ffaf44337f2",
+          "sha256": "386aeaa00193363db53bd4c259c0d43a3e263d02a824159f95f2fe3473d88dd3",
+          "sha1": "b6cd714f88d3050e5dfb273b098558235364a5f9",
+          "md5": "db4c08212335b9cf31dcb808a0c1ea2b"
+        }
+      ]
+    }
+  ]
+}

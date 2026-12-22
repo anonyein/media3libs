@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "androidx.media3",
+    "module": "media3-decoder-av1",
+    "version": "1.12.0-rc02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-decoder",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-decoder-av1-1.12.0-rc02.aar",
+          "url": "media3-decoder-av1-1.12.0-rc02.aar",
+          "size": 2309359,
+          "sha512": "00f248ac7bc7c2724ed39196d0983e3d6cbecb6029e07f544bb7e421c4af8d085415feeee9b0c1665c3cbc2354aa2682bd4bddb363e5e852fe79c5610da1531b",
+          "sha256": "fa7434d479b2b9c46d167a4d93d5f79fb93ec272fe741dbb07b81696542ac7ae",
+          "sha1": "6002c013fbc43aaae78824b08222c057b0f8577d",
+          "md5": "d47cb80e21073ebaf30891a49f619daa"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-decoder",
+          "version": {
+            "requires": "1.12.0-rc02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "media3-decoder-av1-1.12.0-rc02.aar",
+          "url": "media3-decoder-av1-1.12.0-rc02.aar",
+          "size": 2309359,
+          "sha512": "00f248ac7bc7c2724ed39196d0983e3d6cbecb6029e07f544bb7e421c4af8d085415feeee9b0c1665c3cbc2354aa2682bd4bddb363e5e852fe79c5610da1531b",
+          "sha256": "fa7434d479b2b9c46d167a4d93d5f79fb93ec272fe741dbb07b81696542ac7ae",
+          "sha1": "6002c013fbc43aaae78824b08222c057b0f8577d",
+          "md5": "d47cb80e21073ebaf30891a49f619daa"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "media3-decoder-av1-1.12.0-rc02-sources.jar",
+          "url": "media3-decoder-av1-1.12.0-rc02-sources.jar",
+          "size": 12371,
+          "sha512": "8d3ab6f22b907f42cfb08bfaac492dcd55f48e492f4329fc3613310981b65dc390c215f193f1140150152df44a847c643e0678c21716d37cd7d57d4bd7d57c00",
+          "sha256": "2795d619d74bd9fde364b2833a0f0265a2e04aa63f8f771e3075f8da8c0a9cde",
+          "sha1": "49d3e723474d41826a461207d4ee63ba7f69479d",
+          "md5": "f585d867cb6f8d576d750b6d36aef714"
+        }
+      ]
+    }
+  ]
+}
